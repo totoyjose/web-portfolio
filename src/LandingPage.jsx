@@ -77,7 +77,7 @@ function LandingPage() {
 
                             <h1>
                                 <span className={styles.titleUp}>Angelo Munoz</span>
-                                <span className={styles.titleDown}>Portfolio</span>
+                                <span className={styles.titleDown}>Portfolioasd</span>
                             </h1>
                         </div>
                         <div id="button">
